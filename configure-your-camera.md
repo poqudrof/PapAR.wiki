@@ -4,6 +4,8 @@
 The calibration steps enables to find the scale between the pixel sizes and the real world sizes. 
 Without the calibration the distance units gets arbitrary and everything gets messed up. 
 
+> You can have a look at the [calibration video](https://youtu.be/VU1QTEQlTHA)
+
 ## Set the resolution, and calibrate. 
 
 ### Preparation 
