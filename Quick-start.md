@@ -1,5 +1,3 @@
-Quick start guide ! 
-
 ## Requirements. 
 
 * A webcam, or Kinect Xbox 360, or Point Grey Camera. 
