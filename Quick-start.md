@@ -6,6 +6,8 @@
 * The PapAR library and its dependencies, (link: [PapAR only](https://github.com/poqudrof/PapAR/releases/download/0.6.1/PapAR.tgz), link: [**PapAR with Depedencies**](https://github.com/poqudrof/PapAR/releases/download/0.6.1/papar-complete.tgz))
 * Download, and **install the library** and its depedencies and **restart Processing**.
 
+> You can also watch the [how to install video](https://www.youtube.com/watch?v=-DIPAFP2MdQ&feature=youtu.be) 
+
 ## Testing the library.
 
 1. Start Processing. Plug the camera. 
