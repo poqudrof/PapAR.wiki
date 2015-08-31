@@ -22,6 +22,11 @@ Quick start guide !
 2. Print the [default tag sheet](https://raw.githubusercontent.com/poqudrof/PapAR/master/data/markers/A3-small1.svg). Printing with [inkscape](https://inkscape.org/fr/) provides best results. If you cannot print in A3, print A4, it is OK for simple use. 
 3. Run the example, and point the camera to the markers. 
 
+## Everything worked fine. 
+
+Congratulations, go to the **[[configure your camera]]** guide. 
+
+
 ## Oops something bad happended... 
 
 Post about in the [issue tracker](https://github.com/poqudrof/PapAR/issues/new) with the error messages. 
